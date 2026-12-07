@@ -58,7 +58,6 @@ export default async function handler(req, res) {
     const country = body.country || body["Delivery Country"];
     const shipTo = body.shipTo || body["Ship-To Locations or Recipients"];
     const recurringProgram = body.recurringProgram || body["Recurring or Program Order"];
-    const vendorOnboarding = body.vendorOnboarding || body["Vendor Onboarding"];
 
     // Required fields match the public form: name, company, email, quantity, details.
     // Budget and the program questions are optional.
@@ -86,7 +85,6 @@ export default async function handler(req, res) {
         <tr><td><strong>收货国家</strong></td><td>${escapeHtml(country || "-")}</td></tr>
         <tr><td><strong>收货地点或人数</strong></td><td>${escapeHtml(shipTo || "-")}</td></tr>
         <tr><td><strong>是否长期项目</strong></td><td>${escapeHtml(recurringProgram || "-")}</td></tr>
-        <tr><td><strong>供应商准入</strong></td><td>${escapeHtml(vendorOnboarding || "-")}</td></tr>
         <tr><td><strong>项目详情</strong></td><td>${escapeHtml(details).replace(/\n/g, "<br>")}</td></tr>
       </table>
     `;

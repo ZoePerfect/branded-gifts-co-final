@@ -276,7 +276,6 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
         <div class="form-group"><label class="form-label" for="ship-to">Locations or Recipients</label><select class="form-input form-select" id="ship-to" name="ship-to"><option value="" selected>Optional</option><option>1 location</option><option>2–10 locations</option><option>11–100 locations</option><option>100+ locations or recipients</option><option>Not sure yet</option></select></div>
         <div class="form-group"><label class="form-label" for="recurring">Recurring Program</label><select class="form-input form-select" id="recurring" name="recurring"><option value="" selected>Optional</option><option>One-time order</option><option>Recurring or program order</option><option>Not sure yet</option></select></div>
       </div>
-      <div class="form-group"><label class="form-label" for="onboarding">Vendor Onboarding (W-9, NDA, Insurance)</label><select class="form-input form-select" id="onboarding" name="onboarding"><option value="" selected>Optional</option><option>Not required</option><option>Required (W-9, NDA, or insurance)</option><option>Not sure yet</option></select></div>
       <div class="form-group"><label class="form-label" for="details">Project Details *</label><textarea class="form-input form-textarea" id="details" name="details" placeholder="Tell us what you're looking for, including products, branding requirements, timeline, and delivery needs." required></textarea></div>
       <button type="submit" class="btn-primary form-submit" id="submitBtn">Request a Program Quote <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></button>
       <p class="form-note">Response within 1 business day</p>
@@ -396,7 +395,6 @@ async function submitForm(){
   const country=document.getElementById('country').value.trim();
   const shipTo=document.getElementById('ship-to').value;
   const recurring=document.getElementById('recurring').value;
-  const onboarding=document.getElementById('onboarding').value;
   const btn=document.getElementById('submitBtn');
   const errEl=document.getElementById('formError');
   if(btn.disabled) return;
@@ -435,7 +433,6 @@ async function submitForm(){
         'Delivery Country':country || 'Not specified',
         'Ship-To Locations or Recipients':shipTo || 'Not specified',
         'Recurring or Program Order':recurring || 'Not specified',
-        'Vendor Onboarding':onboarding || 'Not specified',
         'Project Details':details
       })
     });
