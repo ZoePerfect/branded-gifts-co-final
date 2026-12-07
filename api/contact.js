@@ -46,11 +46,23 @@ export default async function handler(req, res) {
   }
 
   try {
-    const { name, company, email, projectType, quantity, details } = req.body || {};
+    const body = req.body || {};
+    const name = body.name;
+    const company = body.company;
+    const email = body.email;
+    const projectType = body.projectType || body["Project Type"];
+    const quantity = body.quantity || body["Estimated Quantity"];
+    const details = body.details || body["Project Details"];
+    const budget = body.budget || body["Total Budget"];
+    const inhand = body.inhand || body["In-Hand Date"];
+    const country = body.country || body["Delivery Country"];
+    const shipTo = body.shipTo || body["Ship-To Locations or Recipients"];
+    const recurringProgram = body.recurringProgram || body["Recurring or Program Order"];
 
-    // 必填字段校验，跟网页表单上的 * 保持一致
-    if (!name || !email || !details) {
-      res.status(400).json({ error: "缺少必填字段：姓名 / 邮箱 / 项目详情" });
+    // Required fields match the public form: name, company, email, quantity, details.
+    // Budget and the program questions are optional.
+    if (!name || !company || !email || !quantity || !details) {
+      res.status(400).json({ error: "Missing required fields: name, company, email, quantity, and project details." });
       return;
     }
 
@@ -64,10 +76,15 @@ export default async function handler(req, res) {
       <h2>新的项目咨询（Branded Gifts Co 网站表单）</h2>
       <table cellpadding="6" cellspacing="0" style="border-collapse:collapse;">
         <tr><td><strong>姓名</strong></td><td>${escapeHtml(name)}</td></tr>
-        <tr><td><strong>公司</strong></td><td>${escapeHtml(company || "-")}</td></tr>
+        <tr><td><strong>公司</strong></td><td>${escapeHtml(company)}</td></tr>
         <tr><td><strong>工作邮箱</strong></td><td>${escapeHtml(email)}</td></tr>
         <tr><td><strong>项目类型</strong></td><td>${escapeHtml(projectType || "-")}</td></tr>
-        <tr><td><strong>预估数量</strong></td><td>${escapeHtml(quantity || "-")}</td></tr>
+        <tr><td><strong>预估数量</strong></td><td>${escapeHtml(quantity)}</td></tr>
+        <tr><td><strong>预算</strong></td><td>${escapeHtml(budget || "-")}</td></tr>
+        <tr><td><strong>到手日期</strong></td><td>${escapeHtml(inhand || "-")}</td></tr>
+        <tr><td><strong>收货国家</strong></td><td>${escapeHtml(country || "-")}</td></tr>
+        <tr><td><strong>收货地点或人数</strong></td><td>${escapeHtml(shipTo || "-")}</td></tr>
+        <tr><td><strong>是否长期项目</strong></td><td>${escapeHtml(recurringProgram || "-")}</td></tr>
         <tr><td><strong>项目详情</strong></td><td>${escapeHtml(details).replace(/\n/g, "<br>")}</td></tr>
       </table>
     `;
@@ -82,7 +99,7 @@ export default async function handler(req, res) {
         from: FROM_EMAIL,
         to: [TO_EMAIL],
         reply_to: email, // 方便直接回复客户
-        subject: `新项目咨询 - ${name}${company ? ` (${company})` : ""}`,
+        subject: `Program quote request - ${name} (${company}) | Qty: ${quantity}`,
         html: emailHtml,
       }),
     });
