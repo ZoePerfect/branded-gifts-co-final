@@ -193,13 +193,17 @@ footer{background:var(--charcoal);border-top:1px solid var(--border);padding:56p
 .pillar-tag{display:inline-block;font-size:9.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(200,169,106,.2);padding:4px 10px;border-radius:2px;margin-top:16px}
 .pillar.full-width{grid-column:1 / -1;display:flex;gap:44px;align-items:center}
 .pillar.full-width .pillar-icon{flex-shrink:0;width:44px;height:44px}
+.why-intro{display:flex;align-items:center;justify-content:space-between;gap:48px}
+@media(max-width:900px){
+  .why-intro{flex-direction:column;align-items:flex-start;gap:28px}
+}
 
 /* CATEGORIES */
 #categories{padding:120px 0;background:var(--obsidian);border-top:1px solid var(--border)}
 .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:56px}
 .cat-card{padding:30px 26px;background:var(--graphite);border-top:2px solid transparent;transition:border-color .3s,background .3s}
 .cat-card:hover{border-color:var(--gold);background:var(--surface)}
-.cat-icon{font-size:24px;margin-bottom:16px;display:block}
+.cat-icon{width:36px;height:36px;margin-bottom:18px;display:block;color:var(--gold);opacity:.8}
 .cat-name{font-family:var(--font-display);font-size:18px;font-weight:400;color:var(--ivory);margin-bottom:7px}
 .cat-examples{font-size:12px;font-weight:300;color:var(--warm-gray);line-height:1.7}
 .cat-tag{font-size:9.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-top:12px;display:block}
@@ -246,7 +250,7 @@ footer{background:var(--charcoal);border-top:1px solid var(--border);padding:56p
 .faq-item.open .faq-icon{transform:rotate(45deg);border-color:var(--gold)}
 .faq-icon svg{width:9px;height:9px;stroke:var(--warm-gray)}
 .faq-a{font-size:13.5px;font-weight:300;color:var(--warm-gray);line-height:1.8;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
-.faq-item.open .faq-a{max-height:300px;padding-bottom:18px}
+.faq-item.open .faq-a{max-height:480px;padding-bottom:18px}
 .faq-view-all{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:13px;font-weight:500;color:var(--gold);text-decoration:none;letter-spacing:.04em;transition:gap .2s}
 .faq-view-all:hover{gap:14px}
 
@@ -277,7 +281,7 @@ footer{background:var(--charcoal);border-top:1px solid var(--border);padding:56p
   .use-cases-grid,.use-cases-grid-2{grid-template-columns:1fr}
   .use-case-card.large{grid-column:span 1}
   .pillars-grid{grid-template-columns:1fr!important}
-  .pillar.full-width{flex-direction:column;gap:20px}
+  .pillar.full-width{grid-column:1 / -1;flex-direction:column;gap:20px}
   .cat-grid{grid-template-columns:1fr 1fr}
   .about-credentials{grid-template-columns:1fr}
   .hero-h1{font-size:40px}
@@ -320,11 +324,6 @@ footer{background:var(--charcoal);border-top:1px solid var(--border);padding:56p
 .nav-cta-wrap{flex-shrink:0}
 .footer-copy-block{display:flex;flex-direction:column;gap:4px}
 .footer-entity{font-size:12px;color:var(--stone);line-height:1.5;max-width:460px}
-.footer-bottom{padding-bottom:84px}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:9000;display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;text-decoration:none;font-family:var(--font-body);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.4)}
-.wa-float:hover{background:#1db954;color:#fff}
-.wa-float svg{width:18px;height:18px;display:block;flex-shrink:0}
-.mobile-menu.open ~ .wa-float{visibility:hidden;pointer-events:none}
 .model-cta{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(200,169,106,.45);padding-bottom:4px;width:fit-content}
 .model-cta:hover{color:var(--ivory);border-color:var(--ivory)}
 html.js .fade-up{opacity:0;transform:translateY(26px)}
@@ -343,10 +342,6 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
 @media(max-width:400px){
   .nav-logo{font-size:16px}
   .nav-cta-wrap a{font-size:9px;padding:7px 8px}
-}
-@media(max-width:640px){
-  .wa-float{width:48px;height:48px;padding:0;border-radius:50%;justify-content:center}
-  .wa-float span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 }
 </style>
 
@@ -384,7 +379,7 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
   <a href="solutions.html">Solutions</a>
   <a href="index.html#how-it-works">How It Works</a>
   <a href="faq.html">FAQ</a>
-  <a href="start.html" style="font-family:var(--font-body);font-size:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase">Start A Branded Project</a>
+  <a href="start.html" style="font-family:var(--font-body);font-size:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase">Request a Program Quote</a>
 </div>
 <nav id="mainNav" role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
@@ -398,7 +393,7 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
         <li><a href="faq.html">FAQ</a></li>
       </ul>
       <div class="nav-cta-wrap">
-        <a href="start.html"><span class="nav-cta-full">Start A Branded Project</span><span class="nav-cta-short">Start a Project</span></a>
+        <a href="start.html"><span class="nav-cta-full">Request a Program Quote</span><span class="nav-cta-short">Request a Quote</span></a>
       </div>
     </div>
     <button class="nav-hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false">
@@ -418,20 +413,20 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
       <h1 class="hero-h1">Branded merchandise,<br><em>elevated.</em></h1>
       <p class="hero-sub">Custom gift kits, branded merchandise and OEM/ODM manufacturing for brands in the US, Europe and worldwide.</p>
       <div class="hero-three-lines">
-        <div class="hero-line"><span class="hero-line-dot"></span>Built for US brands and promo buyers.</div>
+        <div class="hero-line"><span class="hero-line-dot"></span>For marketing, HR, events and procurement teams.</div>
         <div class="hero-line"><span class="hero-line-dot"></span>Vetted China factories, inspected before shipping.</div>
         <div class="hero-line"><span class="hero-line-dot"></span>DDP delivery to 40+ countries.</div>
       </div>
       <div class="hero-actions">
-        <a href="start.html" class="btn-primary">Start A Branded Project <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+        <a href="start.html" class="btn-primary">Request a Program Quote <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
         <a href="#what-we-do" class="btn-ghost">Explore Solutions</a>
       </div>
       <div class="hero-stats">
-        <div class="hero-stat"><span class="hero-stat-num">10+</span><span class="hero-stat-label">Years of Industry Experience</span></div>
-        <div class="hero-stat"><span class="hero-stat-num">1,000+</span><span class="hero-stat-label">Projects Completed</span></div>
+        <div class="hero-stat"><span class="hero-stat-num">10+</span><span class="hero-stat-label">Years of Team Experience</span></div>
+        <div class="hero-stat"><span class="hero-stat-num">1,000+</span><span class="hero-stat-label">Team Projects Completed</span></div>
         <div class="hero-stat"><span class="hero-stat-num">40+</span><span class="hero-stat-label">Countries Delivered</span></div>
-        <div class="hero-stat"><span class="hero-stat-num">200–50K+</span><span class="hero-stat-label">Units Per Order</span></div>
-        <div class="hero-stat"><span class="hero-stat-num">98%</span><span class="hero-stat-label">On-Time Delivery</span></div>
+        <div class="hero-stat"><span class="hero-stat-num">50,000+</span><span class="hero-stat-label">Units per Program</span></div>
+        <div class="hero-stat"><span class="hero-stat-num">98%</span><span class="hero-stat-label">Team On-Time Delivery</span></div>
       </div>
     </div>
   </div>
@@ -485,14 +480,14 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
       <span class="eyebrow">What We Do</span>
       <span class="section-rule"></span>
       <h2 class="section-h2" id="what-we-do-heading" style="max-width:620px">Specializing in custom gift sets<br>and <em>kitting programs.</em></h2>
-      <p class="section-sub" style="max-width:480px">From 200-unit onboarding kits to 50,000-unit event programs — we source, produce, brand, kit, and deliver anywhere in the world.</p>
+      <p class="section-sub" style="max-width:520px">Onboarding kits, executive gifting, and event programs — managed from sourcing to doorstep.</p>
     </div>
   </div>
   <div style="padding-bottom:120px">
     <div class="use-cases-grid">
       <a class="use-case-card large" href="start.html?type=welcome-kits">
         <img src="welcome-kit.jpg" alt="Welcome kit" loading="lazy">
-        <div class="use-case-overlay"><span class="use-case-num">01</span><div class="use-case-meta">Custom Kitting · MOQ 200 Units</div><h3 class="use-case-title">Welcome Kits &amp; Onboarding Sets</h3><p class="use-case-desc">Full-custom kitting: box, tissue, insert card, and curated products. OEM packaging available.</p></div>
+        <div class="use-case-overlay"><span class="use-case-num">01</span><div class="use-case-meta">Custom Kitting · Turnkey Programs</div><h3 class="use-case-title">Welcome Kits &amp; Onboarding Sets</h3><p class="use-case-desc">Full-custom kitting: box, tissue, insert card, and curated products. OEM packaging available.</p></div>
       </a>
       <a class="use-case-card" href="start.html?type=tech-kits">
         <img src="tech-remote-kit.jpg" alt="Tech remote kit" loading="lazy">
@@ -511,7 +506,7 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
 <!-- WHY US — id="why-us" (About Us nav scrolls here) -->
 <section id="why-us" aria-labelledby="why-us-heading">
   <div class="container">
-    <div class="fade-up" style="display:flex;align-items:center;justify-content:space-between;gap:48px">
+    <div class="fade-up why-intro">
       <div>
         <span class="eyebrow">Why BRANDED GIFTS CO</span>
         <span class="section-rule"></span>
@@ -520,15 +515,15 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
       </div>
       <div style="flex-shrink:0;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px">
         <span style="font-size:10.5px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold)">LET'S TALK</span>
-        <a href="start.html" style="display:inline-flex;align-items:center;gap:10px;background:transparent;border:1px solid var(--gold);color:var(--gold);font-family:var(--font-body);font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;padding:15px 32px;border-radius:2px;transition:background .25s,color .25s;white-space:nowrap" onmouseover="this.style.background='var(--gold)';this.style.color='var(--obsidian)'" onmouseout="this.style.background='transparent';this.style.color='var(--gold)'">Start A Conversation &nbsp;&#8594;</a>
+        <a href="start.html" style="display:inline-flex;align-items:center;gap:10px;background:transparent;border:1px solid var(--gold);color:var(--gold);font-family:var(--font-body);font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;padding:15px 32px;border-radius:2px;transition:background .25s,color .25s;white-space:nowrap" onmouseover="this.style.background='var(--gold)';this.style.color='var(--obsidian)'" onmouseout="this.style.background='transparent';this.style.color='var(--gold)'">Request a Program Quote &nbsp;&#8594;</a>
       </div>
     </div>
     <div class="pillars-grid fade-up d1">
-      <div class="pillar"><svg class="pillar-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="20" cy="20" r="17"/><path d="M20 8v6M20 26v6M8 20h6M26 20h6"/><circle cx="20" cy="20" r="6"/></svg><h3 class="pillar-title">10+ Years in the Promotional Products Industry</h3><p class="pillar-body">Our team has more than 10 years of experience in the promotional products industry. We know how brands buy, how distributors operate, and how factories produce.</p><span class="pillar-tag">Industry Experience</span></div>
+      <div class="pillar"><svg class="pillar-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="20" cy="20" r="17"/><path d="M20 8v6M20 26v6M8 20h6M26 20h6"/><circle cx="20" cy="20" r="6"/></svg><h3 class="pillar-title">10+ Years of Team Industry Experience</h3><p class="pillar-body">Our team has more than 10 years of experience in the promotional products industry. We know how brands buy, how distributors operate, and how factories produce.</p><span class="pillar-tag">Team Experience</span></div>
       <div class="pillar"><svg class="pillar-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="4" y="12" width="14" height="10" rx="1"/><rect x="22" y="8" width="14" height="14" rx="1"/><path d="M11 22v8M29 22v10M4 30h32"/></svg><h3 class="pillar-title">Direct Access to China Manufacturing</h3><p class="pillar-body">We work directly with a vetted network of Chinese factories — factory-direct pricing, faster communication, tighter quality control for you.</p><span class="pillar-tag">Factory-Direct Network</span></div>
       <div class="pillar"><svg class="pillar-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M8 32L20 8l12 24"/><path d="M13 22h14"/></svg><h3 class="pillar-title">OEM &amp; ODM Product Development</h3><p class="pillar-body">Your logo on an existing product (OEM) or a completely original design (ODM) — we manage concept, tooling, sampling, production, and QC.</p><span class="pillar-tag">OEM · ODM · Private Label</span></div>
       <div class="pillar"><svg class="pillar-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="6" y="10" width="28" height="20" rx="2"/><path d="M6 16h28M13 10V7M27 10V7"/><path d="M12 22h6M20 22h8"/></svg><h3 class="pillar-title">Premium Packaging &amp; Kitting Expertise</h3><p class="pillar-body">Custom gift set assembly is what we do best. We design packaging, source products, assemble kits, and fulfill to one address or thousands of recipients.</p><span class="pillar-tag">Custom Kitting · Gift Sets</span></div>
-      <div class="pillar"><svg class="pillar-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 34V20l8-8M36 34V20l-8-8M4 20h32"/><rect x="14" y="14" width="12" height="20" rx="1"/></svg><h3 class="pillar-title">Projects from 200 to 50,000+ Units</h3><p class="pillar-body">Growing brands on their first 200-kit programs to enterprise teams on 50,000-unit campaigns. Same quality process and attention to detail at every scale.</p><span class="pillar-tag">Any Scale · Same Quality</span></div>
+      <div class="pillar"><svg class="pillar-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 34V20l8-8M36 34V20l-8-8M4 20h32"/><rect x="14" y="14" width="12" height="20" rx="1"/></svg><h3 class="pillar-title">Pilot to 50,000+ Units, One QC Process</h3><p class="pillar-body">A pilot run and a 50,000-unit program go through the same quality process, with the same attention to detail at every scale.</p><span class="pillar-tag">One QC Process</span></div>
       <div class="pillar"><svg class="pillar-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="20" cy="20" r="15"/><path d="M5 20h30M20 5c-5 5-5 25 0 30M20 5c5 5 5 25 0 30"/></svg><h3 class="pillar-title">Global DDP Delivery</h3><p class="pillar-body">Delivered Duty Paid to your warehouse, office, or individual recipients in 40+ countries. One invoice. No surprise import costs.</p><span class="pillar-tag">40+ Countries · DDP Terms</span></div>
       <div class="pillar full-width"><svg class="pillar-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 20c0-7.7 6.3-14 14-14s14 6.3 14 14-6.3 14-14 14S6 27.7 6 20z"/><path d="M20 12v8l5 5"/><path d="M10 20h4M26 20h4M20 10v4M20 26v4"/></svg><div style="flex:1"><h3 class="pillar-title">One Partner from Concept to Doorstep</h3><p class="pillar-body" style="max-width:760px">Brief, sourcing, sampling, production, quality inspection, packaging, kitting, and global delivery — managed by one partner. No vendor juggling, no handoffs, no gaps.</p><span class="pillar-tag">End-to-End Program Management</span></div></div>
     </div>
@@ -539,20 +534,20 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
 <section id="categories" aria-labelledby="cat-heading">
   <div class="container">
     <div class="fade-up">
-      <span class="eyebrow">Product Categories</span>
+      <span class="eyebrow">Project Types</span>
       <span class="section-rule"></span>
-      <h2 class="section-h2" id="cat-heading" style="max-width:560px">Hundreds of products.<br><em>One partner.</em></h2>
-      <p class="section-sub" style="max-width:460px">We source, develop, and brand across every major promotional products category.</p>
+      <h2 class="section-h2" id="cat-heading" style="max-width:560px">Project types.<br><em>One partner.</em></h2>
+      <p class="section-sub" style="max-width:480px">Welcome kits, custom packaging, and branded programs — we source, develop, and brand them with one partner.</p>
     </div>
     <div class="cat-grid fade-up d1">
-      <a class="cat-card" href="start.html?type=welcome-kits"><span class="cat-icon">🎁</span><h3 class="cat-name">Welcome Kits</h3><p class="cat-examples">Custom boxes, tissue, branded inserts, curated multi-product sets</p><span class="cat-tag">Our Core Specialty</span></a>
-      <a class="cat-card" href="start.html?type=drinkware"><span class="cat-icon">☕</span><h3 class="cat-name">Drinkware</h3><p class="cat-examples">Tumblers, mugs, water bottles, wine glasses, can coolers</p><span class="cat-tag">MOQ 200 Units</span></a>
-      <a class="cat-card" href="start.html?type=apparel"><span class="cat-icon">👕</span><h3 class="cat-name">Apparel</h3><p class="cat-examples">T-shirts, hoodies, jackets, hats, polos, socks, custom woven labels</p><span class="cat-tag">Embroidery · Screen Print</span></a>
-      <a class="cat-card" href="start.html?type=tech"><span class="cat-icon">💻</span><h3 class="cat-name">Tech Accessories</h3><p class="cat-examples">Wireless chargers, cables, power banks, webcam covers, earbuds</p><span class="cat-tag">OEM Available</span></a>
-      <a class="cat-card" href="start.html?type=packaging"><span class="cat-icon">📦</span><h3 class="cat-name">Custom Packaging</h3><p class="cat-examples">Rigid boxes, mailers, gift bags, tissue, inserts, hang tags</p><span class="cat-tag">Full Custom · ODM</span></a>
-      <a class="cat-card" href="start.html?type=office"><span class="cat-icon">🗂️</span><h3 class="cat-name">Office Essentials</h3><p class="cat-examples">Notebooks, pens, desk mats, planners, portfolios, organizers</p><span class="cat-tag">Laser · Deboss · Print</span></a>
-      <a class="cat-card" href="start.html?type=travel"><span class="cat-icon">✈️</span><h3 class="cat-name">Travel &amp; Lifestyle</h3><p class="cat-examples">Luggage tags, toiletry bags, passport holders, tote bags, blankets</p><span class="cat-tag">Global DDP Ready</span></a>
-      <a class="cat-card" href="start.html?type=eco"><span class="cat-icon">🌿</span><h3 class="cat-name">Eco-Friendly</h3><p class="cat-examples">Recycled materials, bamboo, organic cotton, biodegradable packaging</p><span class="cat-tag">Third-Party Testing on Request</span></a>
+      <a class="cat-card" href="start.html?type=welcome-kits"><svg class="cat-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M6 16l14-6 14 6-14 6-14-6z"/><path d="M6 16v12l14 6 14-6V16"/><path d="M20 22v12"/></svg><h3 class="cat-name">Welcome Kits</h3><p class="cat-examples">Custom boxes, tissue, branded inserts, curated multi-product sets</p><span class="cat-tag">Our Core Specialty</span></a>
+      <a class="cat-card" href="start.html?type=packaging"><svg class="cat-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M8 16h24l-2-6H10l-2 6z"/><path d="M8 16v14h24V16"/><path d="M20 10v6M8 22h24"/></svg><h3 class="cat-name">Custom Packaging</h3><p class="cat-examples">Rigid boxes, mailers, gift bags, tissue, inserts, hang tags</p><span class="cat-tag">Full Custom · ODM</span></a>
+      <a class="cat-card" href="start.html?type=drinkware"><svg class="cat-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M14 8h10l-1.2 18a4 4 0 0 1-4 3.4h-.2a4 4 0 0 1-4-3.4L14 8z"/><path d="M13 14h12"/><path d="M24 12h4.5a2.8 2.8 0 0 1 0 5.6H24"/></svg><h3 class="cat-name">Drinkware</h3><p class="cat-examples">Tumblers, mugs, water bottles, wine glasses, can coolers</p><span class="cat-tag">Laser · Deboss · Print</span></a>
+      <a class="cat-card" href="start.html?type=apparel"><svg class="cat-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M15 10l5 3 5-3 7 4-3 6h-4v13H15V20h-4l-3-6 7-4z"/></svg><h3 class="cat-name">Apparel</h3><p class="cat-examples">T-shirts, hoodies, jackets, hats, polos, socks, custom woven labels</p><span class="cat-tag">Embroidery · Screen Print</span></a>
+      <a class="cat-card" href="start.html?type=tech"><svg class="cat-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="6" y="10" width="28" height="16" rx="1.5"/><path d="M16 32h8M20 26v6"/></svg><h3 class="cat-name">Tech Accessories</h3><p class="cat-examples">Wireless chargers, cables, power banks, webcam covers, earbuds</p><span class="cat-tag">OEM Available</span></a>
+      <a class="cat-card" href="start.html?type=office"><svg class="cat-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="11" y="6" width="18" height="28" rx="1"/><path d="M16 6v28M11 14h5M11 20h5M11 26h5"/></svg><h3 class="cat-name">Office Essentials</h3><p class="cat-examples">Notebooks, pens, desk mats, planners, portfolios, organizers</p><span class="cat-tag">Laser · Deboss · Print</span></a>
+      <a class="cat-card" href="start.html?type=travel"><svg class="cat-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="8" y="14" width="24" height="16" rx="2"/><path d="M16 14V11a4 4 0 0 1 8 0v3M8 22h24"/></svg><h3 class="cat-name">Travel &amp; Lifestyle</h3><p class="cat-examples">Luggage tags, toiletry bags, passport holders, tote bags, blankets</p><span class="cat-tag">Global DDP Ready</span></a>
+      <a class="cat-card" href="start.html?type=eco"><svg class="cat-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M11 28c8-1 15-8 17-17-9 2-16 9-17 17z"/><path d="M13 26c4-4 8-8 13-11"/></svg><h3 class="cat-name">Eco-Friendly</h3><p class="cat-examples">Recycled materials, bamboo, organic cotton, biodegradable packaging</p><span class="cat-tag">Third-Party Testing on Request</span></a>
     </div>
   </div>
 </section>
@@ -567,7 +562,7 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
         <h2 class="section-h2" id="how-it-works-heading" style="max-width:360px">Simple process.<br><em>Reliable</em> results.</h2>
         <p class="section-sub" style="max-width:320px;margin-top:18px">We manage sourcing, production, QC, and delivery. You get a clear quote, sample approval, and on-time delivery.</p>
         <a href="start.html" class="btn-primary" style="display:inline-flex;margin-top:40px">
-          Get a Proposal <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg>
+          Get a Program Proposal <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg>
         </a>
       </div>
       <div class="process-steps fade-up d2">
@@ -593,14 +588,14 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
         <span class="section-rule"></span>
         <p style="font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--warm-gray);margin-bottom:20px">PROMOTIONAL PRODUCTS · OEM / ODM · CUSTOM KITTING</p>
         <blockquote class="about-blockquote">"We built the bridge between what brands need and what manufacturing can actually deliver."</blockquote>
-        <p class="about-body">BRANDED GIFTS CO is a US-based company serving brands across the US, Europe and beyond, specializing in custom merchandise, gift set kitting, and OEM/ODM manufacturing. Our sourcing, production, and quality control operations are based in China, backed by over 10 years of experience in the promotional products industry.</p>
+        <p class="about-body">BRANDED GIFTS CO is a US-based company serving brands across the US, Europe and beyond, specializing in custom merchandise, gift set kitting, and OEM/ODM manufacturing. Our sourcing, production, and quality control operations are based in China, backed by a team with over 10 years of experience in the promotional products industry.</p>
         <p class="about-body">We are not a catalog company or a design studio. We are an operational partner with established factory partnerships, proven QC processes, and reliable delivery infrastructure.</p>
         <p class="about-body">Whether you're a brand looking for a dependable kitting partner or a distributor who needs a supplier that understands your business, we're built to support your projects from sourcing to delivery.</p>
         <div class="about-credentials">
-          <div class="cred-item"><span class="cred-num">10+</span><span class="cred-label">Years of Industry Experience</span></div>
-          <div class="cred-item"><span class="cred-num">1,000+</span><span class="cred-label">Projects Completed</span></div>
+          <div class="cred-item"><span class="cred-num">10+</span><span class="cred-label">Years of Team Experience</span></div>
+          <div class="cred-item"><span class="cred-num">1,000+</span><span class="cred-label">Team Projects Completed</span></div>
           <div class="cred-item"><span class="cred-num">40+</span><span class="cred-label">Countries Delivered</span></div>
-          <div class="cred-item"><span class="cred-num">200–50K+</span><span class="cred-label">Units Per Order</span></div>
+          <div class="cred-item"><span class="cred-num">50,000+</span><span class="cred-label">Units per Program</span></div>
         </div>
       </div>
     </div>
@@ -623,13 +618,13 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
         <div class="faq-contact-actions">
           <a href="mailto:hello@brandedgiftsco.com" class="btn-primary" style="justify-content:center">Email Us <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
           <a href="https://wa.me/16262953863" class="btn-whatsapp">💬 WhatsApp</a>
-          <a href="start.html" class="btn-outline">Start A Branded Project</a>
+          <a href="start.html" class="btn-outline">Request a Program Quote</a>
         </div>
       </div>
       <div class="fade-up d1">
         <div class="faq-list">
-          <div class="faq-item"><div class="faq-q" tabindex="0" role="button" aria-expanded="false" onclick="toggleFaq(this)">Do you work with promotional products distributors?<span class="faq-icon"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 1v8M1 5h8"/></svg></span></div><div class="faq-a">Yes. Promotional products distributors are one of our primary customer groups. With over 10 years of experience, we understand distributor requirements such as tight deadlines, custom branding, kitting projects, drop shipments, and large-volume orders.</div></div>
-          <div class="faq-item"><div class="faq-q" tabindex="0" role="button" aria-expanded="false" onclick="toggleFaq(this)">What is your MOQ?<span class="faq-icon"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 1v8M1 5h8"/></svg></span></div><div class="faq-a">MOQ depends on the product and the level of customization. Most projects start at 200 units. OEM and custom-developed products typically start at 1,000 units, and custom packaging often starts at 500 pieces. We do not require a minimum order amount. Share your quantity, budget, and timeline and we will recommend what is practical.</div></div>
+          <div class="faq-item"><div class="faq-q" tabindex="0" role="button" aria-expanded="false" onclick="toggleFaq(this)">Do you work with promotional products distributors?<span class="faq-icon"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 1v8M1 5h8"/></svg></span></div><div class="faq-a">Yes. Promotional products distributors are one of our primary customer groups. Our team has over 10 years of industry experience, and we understand distributor requirements such as tight deadlines, custom branding, kitting projects, drop shipments, and large-volume orders.</div></div>
+          <div class="faq-item"><div class="faq-q" tabindex="0" role="button" aria-expanded="false" onclick="toggleFaq(this)">What is your MOQ?<span class="faq-icon"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 1v8M1 5h8"/></svg></span></div><div class="faq-a">MOQ depends on the product and the level of customization. Most projects start at 200 units. OEM and custom-developed products typically start at 1,000 units, and custom packaging often starts at 500 pieces. We do not require a minimum order amount. Larger programs unlock better unit pricing and more customization options. Share your quantity, budget, and timeline and we will recommend what is practical.</div></div>
           <div class="faq-item"><div class="faq-q" tabindex="0" role="button" aria-expanded="false" onclick="toggleFaq(this)">Can you handle OEM and ODM projects?<span class="faq-icon"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 1v8M1 5h8"/></svg></span></div><div class="faq-a">Absolutely. We support OEM and ODM manufacturing, including custom product development, private labeling, custom packaging, and branded merchandise programs.</div></div>
           <div class="faq-item"><div class="faq-q" tabindex="0" role="button" aria-expanded="false" onclick="toggleFaq(this)">Can you create custom packaging?<span class="faq-icon"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 1v8M1 5h8"/></svg></span></div><div class="faq-a">Yes. We offer custom gift boxes, mailer boxes, retail packaging, inserts, sleeves, labels, and fully branded kitting experiences.</div></div>
           <div class="faq-item"><div class="faq-q" tabindex="0" role="button" aria-expanded="false" onclick="toggleFaq(this)">Can you manage kitting and fulfillment?<span class="faq-icon"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 1v8M1 5h8"/></svg></span></div><div class="faq-a">Yes. We source products, assemble kits, apply branding, package items, and arrange global delivery — from employee onboarding kits to influencer boxes and corporate gifting programs.</div></div>
@@ -647,9 +642,9 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
       <span class="cta-eyebrow">Ready to Get Started?</span>
       <h2 class="cta-h2">US-Based Service.<br><em>China-Powered</em> Manufacturing.</h2>
       <p class="cta-body">Tell us what you're looking for, and we'll help source, customize, kit, and deliver it.</p>
-      <p class="cta-detail">Response within 1 business day &nbsp;·&nbsp; Itemized quote provided &nbsp;·&nbsp; No commitment required</p>
+      <p class="cta-detail">Response within 1 business day &nbsp;·&nbsp; Itemized quote provided</p>
       <div class="cta-actions">
-        <a href="start.html" class="btn-primary" style="padding:16px 40px;font-size:11.5px">Start A Branded Project <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+        <a href="start.html" class="btn-primary" style="padding:16px 40px;font-size:11.5px">Request a Program Quote <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
         <a href="https://wa.me/16262953863" class="btn-whatsapp">💬 Let's Talk</a>
       </div>
     </div>
@@ -692,7 +687,7 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
           <li><a href="index.html#why-us">Why Choose Us</a></li>
           <li><a href="index.html#how-it-works">How It Works</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="start.html">Start A Branded Project</a></li>
+          <li><a href="start.html">Request a Program Quote</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -702,7 +697,7 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
           <li><a href="mailto:hello@brandedgiftsco.com">hello@brandedgiftsco.com</a></li>
           <li><a href="tel:+16262953863">+1 (626) 295-3863</a></li>
           <li><a href="https://wa.me/16262953863">WhatsApp</a></li>
-          <li><a href="start.html">Start a Project</a></li>
+          <li><a href="start.html">Request a Program Quote</a></li>
         </ul>
       </div>
     </div>
@@ -747,9 +742,5 @@ function toggleFaq(trigger){
 document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleFaq(q)}}));
 
 </script>
-<a class="wa-float" href="https://wa.me/16262953863" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 2.1 16.8L1 23l6.4-1.1A11 11 0 0 0 20.5 3.5zM12 20.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.8.7.7-3.7-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.3a.5.5 0 0 0 0-.5c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.4 4c.6.2 1.1.3 1.5.4a3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.2-.2-.4-.3z"/></svg>
-  <span>WhatsApp</span>
-</a>
 </body>
 </html>
