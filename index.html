@@ -352,7 +352,9 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
 .hero-content{padding-bottom:96px}
 .hero-stats{row-gap:8px}
 .hero-stat-num{white-space:nowrap}
+.hero-stat-phrase{font-size:22px;line-height:1.15;white-space:normal;max-width:9.5em;margin-bottom:0}
 .hero-stat-label{display:block;max-width:12em;line-height:1.35}
+.cred-phrase{font-size:20px;line-height:1.25;white-space:normal;max-width:11em}
 @media(max-width:1100px){
   .hero-stat{flex:1 1 30%;min-width:0;max-width:calc(33.333% - 4px);margin-right:0;padding:16px 14px 12px 0;border-right:none}
   .hero-stat:last-child{margin-right:0}
@@ -360,6 +362,7 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
 @media(max-width:640px){
   .hero-stat{flex:1 1 46%;max-width:calc(50% - 4px);padding:14px 12px 10px 0}
   .hero-stat-num{font-size:30px}
+  .hero-stat-phrase{font-size:18px;max-width:8.6em}
 }
 .use-case-card,.cat-card{display:block;color:inherit;text-decoration:none}
 .use-case-card:focus-visible,.cat-card:focus-visible{outline:1px solid var(--gold);outline-offset:-3px}
@@ -425,7 +428,7 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
         <div class="hero-stat"><span class="hero-stat-num">10+</span><span class="hero-stat-label">Years of Team Experience</span></div>
         <div class="hero-stat"><span class="hero-stat-num">1,000+</span><span class="hero-stat-label">Team Projects Completed</span></div>
         <div class="hero-stat"><span class="hero-stat-num">40+</span><span class="hero-stat-label">Countries Delivered</span></div>
-        <div class="hero-stat"><span class="hero-stat-num">50,000+</span><span class="hero-stat-label">Units per Program</span></div>
+        <div class="hero-stat"><span class="hero-stat-num hero-stat-phrase">From first orders to 50,000+ units</span></div>
         <div class="hero-stat"><span class="hero-stat-num">98%</span><span class="hero-stat-label">Team On-Time Delivery</span></div>
       </div>
     </div>
@@ -595,7 +598,7 @@ html.js .fade-up.visible{opacity:1;transform:translateY(0)}
           <div class="cred-item"><span class="cred-num">10+</span><span class="cred-label">Years of Team Experience</span></div>
           <div class="cred-item"><span class="cred-num">1,000+</span><span class="cred-label">Team Projects Completed</span></div>
           <div class="cred-item"><span class="cred-num">40+</span><span class="cred-label">Countries Delivered</span></div>
-          <div class="cred-item"><span class="cred-num">50,000+</span><span class="cred-label">Units per Program</span></div>
+          <div class="cred-item"><span class="cred-num cred-phrase">From first orders to 50,000+ units</span></div>
         </div>
       </div>
     </div>
